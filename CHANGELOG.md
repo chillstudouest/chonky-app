@@ -1,5 +1,9 @@
 # What's new in Chonky
 
+## 0.6 — December 30, 2026
+
+- In the settings, under Intelligence, you can now choose the model of each use: small decisions, background tasks, drawings, widgets, memories and more. The defaults stay as they were, and one click brings them back. With another service, each use can have any of its models.
+
 ## 0.5 — December 30, 2026
 
 - In the settings, how much Chonky thinks before answering is now called "Thinking level".
