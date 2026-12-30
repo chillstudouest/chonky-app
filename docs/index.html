@@ -46,13 +46,25 @@ h3{font-size:23px;line-height:1.3;letter-spacing:-.02em;font-weight:600;margin-b
 .intro h1{grid-column:1/-1}
 .intro p{font-size:21px;line-height:1.45;color:var(--soft);max-width:34em;text-wrap:pretty}
 .film{position:relative;border:1px solid var(--ink)}
-.film video{display:block;width:100%;height:auto;aspect-ratio:16/10;background:var(--honey)}
-.film button{position:absolute;left:16px;top:16px;width:48px;height:48px;padding:0;border:0;background:var(--cream);cursor:pointer;display:grid;place-items:center}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/10;background:var(--honey);cursor:pointer}
+.film button{position:absolute;left:16px;top:16px;height:48px;padding:0 20px 0 16px;border:0;background:var(--cream);color:var(--ink);font:500 17px Inter,system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;gap:12px}
 .film button:hover{background:var(--honey)}
 .film button svg{width:16px;height:16px;fill:var(--ink)}
+.film #sound{left:auto;right:16px;width:auto;padding:0 20px 0 16px;display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--cream);font:500 17px Inter,system-ui,sans-serif}
+.film #sound svg{width:22px;height:22px;fill:var(--honey)}
+.film #sound:hover{background:#3a3a40}
+.film #sound .on,.film.loud #sound .off{display:none}.film.loud #sound .on{display:block}
 .film .play,.film.still .pause{display:none}.film.still .play{display:block}
-.parts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(8,1fr);border:1px solid var(--ink);border-top:0}
-.parts li+li{border-left:1px solid var(--line)}
+/* Before it starts: the cat, and the play button in the bubble at its mouth. Same places as the poster of packaging/film. */
+.film .bubble{display:none}
+.film.new #sound,.film.new #hold .play,.film.new #hold span{display:none}
+.film.new #hold{left:53.6%;top:20.8%;bottom:auto;width:32.5%;height:auto;padding:0;background:none;transform-origin:0 60%;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.film.new .bubble{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 14px rgba(60,20,0,.22))}
+.bubble .in{fill:var(--cream)}.bubble .go{fill:#fa500f}
+.film.new:hover #hold{transform:scale(1.05)}.film.new #hold:active{transform:scale(.98)}
+.film.new:hover .in{fill:#fff}
+.parts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--ink);border-top:0}
+.parts li{background:var(--cream)}
 .parts button{position:relative;display:block;width:100%;height:100%;min-height:92px;padding:18px 14px 16px;border:0;background:none;color:var(--soft);font:500 16px/1.3 Inter,system-ui,sans-serif;letter-spacing:-.01em;text-align:left;cursor:pointer}
 .parts button:hover,.parts [aria-current]{color:var(--ink)}
 .parts button:hover{background:var(--paper)}
@@ -83,8 +95,6 @@ footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;padding-block:32px;color:var(--soft)}
 footer a{padding:12px 0}
 @media (max-width:1000px){
- .parts{grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
- .parts li{background:var(--cream)}.parts li+li{border-left:0}
  .ways{grid-template-columns:1fr 1fr}
  .ways li:nth-child(3){border-left:0}.ways li:nth-child(n+3){border-top:1px solid var(--line)}
 }
@@ -94,6 +104,8 @@ footer a{padding:12px 0}
  .get{display:flex;justify-content:center}
  .film video{aspect-ratio:4/5}
  .film button{top:auto;bottom:calc(22.3% + 12px);left:12px}
+ .film #sound{right:12px}
+ .film.new #hold{left:55.6%;top:37%;width:42.2%}
  .parts,.leaves{grid-template-columns:1fr 1fr}
  .parts button{min-height:76px}
  .leaves,.steps,.last{grid-template-columns:1fr}
@@ -122,19 +134,22 @@ footer a{padding:12px 0}
   <p>Say it in plain words. Chonky sees your screen, then clicks, types, browses and sorts your files for you.</p>
   <a class="get" href="https://github.com/chillstudouest/voxmose-download/releases/latest/download/Vox.dmg"><svg viewBox="0 0 11 12" shape-rendering="crispEdges" aria-hidden="true"><path d="M4 0h3v4h3v1h-1v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h3zM0 9h2v1h7v-1h2v3h-11z"/></svg>Download for Mac</a>
  </div>
- <div class="film still" id="film">
-  <video id="video" muted loop playsinline preload="metadata" aria-label="Eight requests said aloud to Chonky, a small black pixel cat, and what it does on the Mac for each one"></video>
-  <button type="button" id="hold" aria-label="Play the film"><svg class="pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="play" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 0l9 6-9 6z"/></svg></button>
+ <div class="film still new" id="film">
+  <video id="video" playsinline preload="metadata" aria-label="Ten requests said aloud to Chonky, a small black pixel cat, and what it does on the Mac for each one"></video>
+  <button type="button" id="hold" aria-label="Play the film"><svg class="bubble" viewBox="0 0 24 14" shape-rendering="crispEdges" aria-hidden="true"><path fill="#1a1a1e" d="M4 2h1v-1h1v-1H22v1h1v1h1V12h-1v1h-1v1H6v-1h-1v-1h-1zM3 6h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM0 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1z"/><path class="in" d="M5 3h1v-1h1v-1H21v1h1v1h1V11h-1v1h-1v1H7v-1h-1v-1h-1zM4 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM4 10h1v1h-1z"/><path class="go" d="M11 3h2v8h-2zM13 4h2v6h-2zM15 5h2v4h-2zM17 6h2v2h-2z"/></svg><svg class="pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="play" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 0l9 6-9 6z"/></svg><span>Play</span></button>
+  <button type="button" id="sound"><svg viewBox="0 0 11 11" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 4h2v-1h1v-1h1v-1h1v9h-1v-1h-1v-1h-1v-1h-2z"/><path class="on" d="M7 4h1v3h-1zM9 2h1v7h-1z"/><path class="off" d="M7 3h1v1h1v1h1v-1h1v1h-1v1h1v1h-1v-1h-1v1h-1v-1h1v-1h-1v-1h-1z"/></svg><span>Mute</span></button>
  </div>
  <ul class="parts" id="parts">
-  <li><button type="button"><i></i>Finds things on your screen</button></li>
-  <li><button type="button"><i></i>Sorts your files</button></li>
-  <li><button type="button"><i></i>Writes, and asks before sending</button></li>
-  <li><button type="button"><i></i>Works while you do</button></li>
-  <li><button type="button"><i></i>Makes the widget you need</button></li>
-  <li><button type="button"><i></i>Edits what you point at</button></li>
-  <li><button type="button"><i></i>Runs on a schedule</button></li>
-  <li><button type="button"><i></i>Uses the model you choose</button></li>
+  <li><button type="button"><i></i>Plays your music</button></li>
+  <li><button type="button"><i></i>Shows you where it is</button></li>
+  <li><button type="button"><i></i>Cleans up what you point at</button></li>
+  <li><button type="button"><i></i>Books, and asks first</button></li>
+  <li><button type="button"><i></i>Searches and takes notes</button></li>
+  <li><button type="button"><i></i>Builds you a widget</button></li>
+  <li><button type="button"><i></i>Runs every day on its own</button></li>
+  <li><button type="button"><i></i>Lets you pick any model</button></li>
+  <li><button type="button"><i></i>Draws while you talk</button></li>
+  <li><button type="button"><i></i>Runs it in your terminal</button></li>
  </ul>
  <p class="mono needs">Apple silicon, macOS 15.2 or later. English, French, Spanish, German, Italian and Portuguese.</p>
 </div></section>
@@ -198,21 +213,24 @@ footer a{padding:12px 0}
 <script>
 const calm=matchMedia("(prefers-reduced-motion:reduce)").matches
 // The film: one version for phones, one for the rest. STARTS comes from packaging/film (CHAPTERS), the last one is the end card.
-const STARTS=[0,4.7,8.8,14.7,21,25,30.8,36.4,41]
+const STARTS=[0,9.8,17.4,32.8,52.8,68.8,87.0,94.6,106.0,123.6,135.6]
 const film=document.getElementById("film"),video=document.getElementById("video"),hold=document.getElementById("hold"),parts=[...document.querySelectorAll("#parts button")]
 const phone=matchMedia("(max-width:760px)")
-// The first showing skips the end card, which would repeat the title above it.
-const load=()=>{const name=phone.matches?"film-tall":"film",going=!video.paused,at=video.currentTime;video.poster=name+".jpg";video.src=name+".mp4#t=0.4";if(at)video.currentTime=at;if(going)video.play().catch(()=>{})}
-const show=()=>{film.classList.toggle("still",video.paused);hold.setAttribute("aria-label",video.paused?"Play the film":"Pause the film")}
+const load=()=>{const name=phone.matches?"film-tall":"film",going=!video.paused,at=video.currentTime;video.poster=name+".jpg";video.src=name+".mp4";if(at)video.currentTime=at;if(going)video.play().catch(()=>{})}
+const show=()=>{film.classList.toggle("still",video.paused);hold.setAttribute("aria-label",video.paused?"Play the film":"Pause the film");hold.lastChild.textContent=video.paused?"Play":"Pause"}
 const mark=()=>{const t=video.currentTime;parts.forEach((b,i)=>{const k=Math.min(1,Math.max(0,(t-STARTS[i])/(STARTS[i+1]-STARTS[i]))),on=k>0&&k<1
  b.firstChild.style.transform=`scaleX(${on?k:0})`;on?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current")})
  if(!video.paused)requestAnimationFrame(mark)}
-let chosen=calm
+// It waits to be started, so that it always starts with its sound: browsers refuse that to a film that starts by itself.
+let chosen=true
 load();phone.addEventListener("change",load)
-video.addEventListener("play",()=>{show();mark()});video.addEventListener("pause",show);video.addEventListener("seeked",mark)
-hold.addEventListener("click",()=>{chosen=!video.paused;video.paused?video.play():video.pause()})
+video.addEventListener("play",()=>{film.classList.remove("new");show();mark()});video.addEventListener("ended",()=>{chosen=true;film.classList.add("new");video.load();show();mark()});video.addEventListener("pause",show);video.addEventListener("seeked",mark)
+const toggle=()=>{chosen=!video.paused;video.paused?video.play():video.pause()}
+hold.addEventListener("click",toggle);video.addEventListener("click",toggle)
+const sound=document.getElementById("sound"),loud=on=>{video.muted=!on;film.classList.toggle("loud",on);sound.lastChild.textContent=on?"Mute":"Turn sound on"}
+loud(true);sound.addEventListener("click",()=>loud(video.muted))
 parts.forEach((b,i)=>b.addEventListener("click",()=>{chosen=false;video.currentTime=STARTS[i]+.02;video.play()}))
-// It plays while it can be seen, unless it was paused by hand.
+// It stops when it leaves the screen, and goes on when it comes back unless it was paused by hand.
 new IntersectionObserver(([e])=>{if(!e.isIntersecting)video.pause();else if(!chosen)video.play().catch(()=>{})},{threshold:.25}).observe(film)
 // The cat at the bottom goes through its day.
 const INK={K:"#1a1a1e",Y:"#ffaf01",O:"#ff8204",N:"#e51300",G:"#8b8879",T:"#6e6b5e",P:"#f0a08c"},cat=document.getElementById("chonky")
