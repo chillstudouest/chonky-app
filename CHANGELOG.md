@@ -1,5 +1,20 @@
 # What's new in Chonky
 
+## 0.7 — December 30, 2026
+
+- Asking for one colour ("make it black") always leaves the text readable: the background follows, instead of a blurry outline.
+- On this Mac, without Claude: Chonky no longer fails every request when many apps are open and little memory is free.
+- The small cat in the notch shows what Chonky is doing at a glance, and a large pause sign when it is paused.
+- The cat starts a little lower: its thinking dots no longer touch the notch.
+- "Pause Vox" and "OK Vox", its former name, work again.
+- Closing an app ("close the terminal", "close my notes") is now as immediate as opening it.
+- Windows obey at once: minimize, maximize, full screen, hide, close, move to a side, a corner, the middle or the other screen, or fill half the screen. "Put it back" returns a window to where it was.
+- An app you have just installed opens as fast as the others, without restarting Chonky.
+- On this Mac, without Claude: Chonky now recognises buttons that send, pay or delete whatever their wording ("Place bid", "Tout supprimer"), and asks you first.
+- "Open the terminal", "can you open my notes?": an app opens at the first pause, without asking the AI, however you put it. And Chonky no longer waits an extra 0.7 s at the end of some sentences.
+- Forms are filled in one go: text, drop-down lists, dates, times and boxes. Chonky checks each field afterwards, and no longer sends a form half filled.
+- Small decisions can now go first to a model made for choosing: Decider, free and on your Mac, Jev with your own key, or a server of yours. Under Intelligence, set "Model for each use" to Custom, then open "Small decisions". Haiku stays the default, and takes over whenever the other one hesitates.
+
 ## 0.6 — December 30, 2026
 
 - In the settings, under Intelligence, you can now choose the model of each use: small decisions, background tasks, drawings, widgets, memories and more. The defaults stay as they were, and one click brings them back. With another service, each use can have any of its models.
