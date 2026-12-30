@@ -2,11 +2,11 @@
 
 **Chonky is a voice assistant that uses your Mac for you.** Say what you want in plain words. It moves the pointer, types, browses, handles files, and tells you when there is something worth hearing.
 
-### [Download Chonky for Mac](https://github.com/chillstudouest/voxmose-download/releases/latest/download/Vox.dmg)
+### [Download Chonky for Mac](https://github.com/chillstudouest/chonky-app/releases/latest/download/Vox.dmg)
 
 Apple silicon, macOS 15.2 or later. **Run it free with a model on your Mac, or with your own API key from the service you like.** You can switch at any time in Settings.
 
-See it at work: **[the film](https://chillstudouest.github.io/voxmose-download/)**.
+See it at work: **[the film](https://chillstudouest.github.io/chonky-app/)**.
 
 ## Any AI model
 
