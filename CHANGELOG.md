@@ -1,4 +1,84 @@
-# What's new in Vox
+# What's new in Chonky
+
+## 0.5 — December 30, 2026
+
+- In the settings, how much Chonky thinks before answering is now called "Thinking level".
+- Vox is now called Chonky. Say "Chonky, …", "Pause Chonky" and "OK Chonky": "Vox" is no longer its name.
+- A new look, light and quiet: cream paper, thin lines, square corners, and a small pixel cat in place of the orb. The cat pricks its ears when it listens, lights three squares while it thinks, turns to its side to push a ball of wool while it acts and closes its eyes when paused.
+- The closed notch shows only the cat's eyes and one line at a time. Open, it is a single sheet with three views: Now, Scheduled and Memory.
+- Put away in the notch, the cat is alive too: it breathes, looks around, moves an ear. Right-click it to bring it back on the screen.
+- Chonky speaks in a comic-style bubble: it steps aside, the bubble opens at its mouth, and everything it says is in there, from the words it hears to its answers.
+- A question from Chonky ("Shall I send it?") waits in its bubble with Yes and No buttons, or under the notch when the cat is put away there. You can still just say it.
+- Chonky has its own lettering, Inter and Space Mono, in the notch and in widgets.
+- New app icon, new menu bar icon, new first-launch window, and widgets start on cream paper with thin lines.
+- Show Chonky what you mean: press ⌘ twice and the mouse becomes Chonky's pointer. Click anything or frame an area, then type or say what you want.
+- Select some text and Chonky knows it: just say "Chonky, rephrase this". A small speech bubble with the cat on its corner also appears at the corner of the text, never over what you selected, to write your request.
+- Chonky can no longer press Send, Pay, Order or Delete without your yes: the app itself now stops it and asks.
+- "Tell me when it's done": Chonky watches the window in front, even behind others, and tells you.
+- After a long request, Chonky quietly checks that nothing was forgotten, and finishes what is missing.
+- An app you name starts opening while you are still speaking.
+- With Chonky set to another language, a few of its own sentences still came out in French. They no longer do.
+- A new widget has no title unless you ask for one, and any word written in it can be removed or changed.
+- Move, resize or restyle a widget in your own words: Chonky no longer refuses because you did not say its name, and no longer makes a second one instead.
+- Chonky no longer opens its own settings to look something up.
+- The notch says what is being done, such as "Creating widget Memory", and scheduled tasks have a short title.
+- A scheduled task that must look something up, such as the weather, no longer turns into a plain spoken reminder.
+- What a scheduled task finds now appears in a small card under the notch, with the result to read. Chonky no longer says it aloud, so it never talks over another answer.
+- Say yes in your own words ("yes, I allow it", "go ahead with that one") and Chonky understands, even a moment after it asked.
+- The script behind a permission is folded away: click "View Script" to read it.
+- Chonky no longer writes about its own work outside the notch.
+- "Every ten minutes, give me the weather" is always planned by Chonky itself, even when asked while it is busy, and no longer asks for full access to your Mac.
+- Chonky keeps quiet after an action, whatever you asked just before.
+- Ask for something to be done and Chonky does it without a word, even while it works on something else: it speaks to answer a question, to ask for what it needs, or to say that something failed. What it keeps to itself shows in the notch.
+- A task that takes a while goes on your task list by itself, even when it is the only one.
+- "Stop this task" also takes off the same work when it was planned for later, leaves what was planned for something else, and the notch shows it.
+- Chonky thinks before it marks several words by group, such as the rhymes of a poem.
+- When you pause in the middle of a sentence, its beginning is no longer lost.
+- Chonky remembers what you asked when it was stopped before answering.
+- Chonky writes on a true black background by default.
+- "Remember this link as Benefiz": Chonky keeps the page under its name, lists it under Memory, and opens it at once when you say "open Benefiz", even misheard.
+- Settings: two choices, on your Mac or online, and every online service is in one list.
+- A key already given shows as dots, with an eye to see it.
+- Talk over Chonky and it goes quiet at once, even before it knows whether you are talking to it. If you were not, it picks up where it left off.
+- Chonky no longer opens a page you kept when you did not name it, no longer stops writing its answers on its own, and keeps to your language while it works.
+- Chonky's memory is shorter: no more settings, complaints or links kept as sentences.
+- When Chonky has finished a task, a check of light draws itself inside the orb. Nothing for what you see at once, like an app that opens or closes.
+- "Pause Chonky" also takes its messages and its question off the screen; the question comes back with "OK Chonky".
+- Chonky runs the harmless scripts it wrote itself without asking.
+- Chonky creates files and folders on your Desktop, in Documents and in Downloads right away, without asking. It never replaces, moves or erases one of yours without your yes.
+- When Chonky does need your yes, it asks in one short sentence instead of showing the script.
+- Chonky no longer narrates what it just did, nor does the same thing twice.
+- Say just "Hi Chonky" and it answers, then listens to what you say next.
+- What you say the moment you open Chonky is heard: the microphone opens with the app, not a few seconds later.
+- Chonky no longer takes up to 14 seconds to start when the Mac has not used it for a while.
+- "Hey, I'm talking to you!", "that's not what I asked": what you say to Chonky during a conversation is no longer taken for somebody else's, and it always answers.
+- Ask about your Mac (free space, battery, memory, what slows it down, IP address, versions) and Chonky asks the system directly: about two seconds, nothing opened on screen.
+- "Open the battery settings": any page of System Settings opens directly, in about a second.
+- "Open Chrome", "Open Excel": the short name of an app is enough to open it at once.
+- Faster with an online model: a request is decided in about 0.9 s instead of 1.4 s.
+- Talk to someone, then ask Chonky in the same breath: the request is now heard.
+- Circling a word no longer freezes Chonky for up to 40 seconds after the Mac restarts.
+- Several steps in one go: Chonky opens an app, fills in the fields and moves on without stopping to look between each one.
+- A task done once in an app is done again faster, with new names, dates or text.
+- Many requests in one sentence: nothing is forgotten, and a search is never announced before it has started.
+- Long comparisons, such as the cheapest train under several conditions, are right far more often.
+- What Chonky types is read back in its field before it calls a form filled in.
+- The task list opens again when a paused request is waiting.
+- A full request spoken over Chonky's voice is no longer mistaken for its own voice.
+- Chonky starts working on a site as soon as it can be read, even when the browser says it is still loading.
+- Several quick settings in one sentence are done without a second round trip.
+- Reminders and planned tasks that come up while Chonky is closed now arrive in Chonky's own name: a click opens Chonky, and each task keeps a single notification.
+- Just after you open Chonky, it knows you are talking to it.
+- The orb lights up only once Chonky can hear you and answer right away.
+- When a task is added, the notch briefly shows the tasks already under way, and the new one joins them.
+- Speak to Chonky while it is busy and it answers right away, instead of staying silent until it has finished.
+- Long measurements, such as what takes the most space on your Mac, are no longer cut off after a minute.
+- Tell Chonky it got it wrong and it does your request again, instead of only apologising.
+- When Chonky is waiting for your yes, you can say something else: it deals with that first.
+- Choose who thinks for Chonky: the built-in model on your Mac, or your own key with OpenAI, Gemini, DeepSeek, Kimi, GLM, Mistral, Grok, Qwen, OpenRouter and many others, or any OpenAI-compatible server.
+- Pick each service's model from its full list, with a different one for long tasks. Chonky tries it before using it, and tells you how fast it answers.
+- Run any model already on your Mac: GGUF and MLX files, and those of Ollama and LM Studio.
+- Search Hugging Face from the settings and download a model in one click; Chonky tells you which are too big for your Mac.
 
 ## 0.4 — December 25, 2026
 
